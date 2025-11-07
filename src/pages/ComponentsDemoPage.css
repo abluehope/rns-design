@@ -1,0 +1,181 @@
+/* Component Demo Page Styles */
+.app {
+  min-height: 100vh;
+  background-color: #f5f6f8;
+}
+
+.app-header {
+  background-color: #ffffff;
+  padding: 40px 80px;
+  border-bottom: 1px solid #d9dbe0;
+  text-align: center;
+}
+
+.app-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1f28;
+  margin-bottom: 12px;
+}
+
+.description {
+  font-size: 15px;
+  color: #515a65;
+  line-height: 1.6;
+}
+
+.app-content {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 60px 80px 100px;
+}
+
+/* Button Sections */
+.button-section {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 40px;
+  margin-bottom: 40px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.button-section h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1f28;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  font-size: 14px;
+  color: #6b7684;
+  margin-bottom: 32px;
+  line-height: 1.5;
+}
+
+.button-group {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+.button-column h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c3542;
+  margin-bottom: 20px;
+}
+
+.button-states {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.state-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.state-label {
+  font-size: 13px;
+  color: #8991a0;
+  font-weight: 500;
+}
+
+/* Input Demo Grid */
+.input-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+}
+
+.input-demo-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-demo-item h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c3542;
+}
+
+/* Example Section */
+.example-section {
+  background-color: #fafbfc;
+}
+
+.example-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.example-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.example-group h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c3542;
+}
+
+.example-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Footer */
+.app-footer {
+  background-color: #2c3542;
+  padding: 24px;
+  text-align: center;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.app-footer p {
+  margin: 0;
+}
+
+/* Hover Demo */
+.hover-demo:hover {
+  /* This forces the hover state to be visible */
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .app-header,
+  .app-content {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-header,
+  .app-content {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .button-section {
+    padding: 24px;
+  }
+
+  .button-group {
+    grid-template-columns: 1fr;
+  }
+
+  .input-demo-grid {
+    grid-template-columns: 1fr;
+  }
+}

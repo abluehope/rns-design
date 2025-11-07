@@ -1,0 +1,117 @@
+/* Checkbox Container */
+.checkbox-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+  padding: 0;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.checkbox-container--disabled,
+.checkbox-container--disabled-select {
+  cursor: not-allowed;
+}
+
+/* Required State (노란색 배경) */
+.checkbox-container--required {
+  background-color: #fffabf;
+  padding: 5px;
+}
+
+/* Error State (빨간색 테두리) */
+.checkbox-container--error {
+  border: 1px solid #ff5a5a;
+  padding: 5px;
+}
+
+/* Checkbox Input (Hidden) */
+.checkbox-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Checkbox Box */
+.checkbox-box {
+  width: 17px;
+  height: 17px;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+/* Unselect State */
+.checkbox-box--unselect {
+  background-color: #ffffff;
+  border: 1px solid #dfdfdf;
+}
+
+.checkbox-container:hover .checkbox-box--unselect {
+  border-color: #639dfa;
+}
+
+/* Select State */
+.checkbox-box--select {
+  background-color: #639dfa;
+  border: 1px solid #639dfa;
+}
+
+.checkbox-container:hover .checkbox-box--select {
+  background-color: #4a86e8;
+  border-color: #4a86e8;
+}
+
+/* Disabled State */
+.checkbox-box--disabled {
+  background-color: #eff2f8;
+  border: 1px solid #dfdfdf;
+}
+
+/* Disabled Select State */
+.checkbox-box--disabled-select {
+  background-color: #639dfa;
+  border: 1px solid #639dfa;
+  opacity: 0.5;
+}
+
+/* Checkmark */
+.checkbox-checkmark {
+  width: 10px;
+  height: 8px;
+}
+
+/* Checkbox Label */
+.checkbox-label {
+  font-family: "Malgun Gothic", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: -0.195px;
+  line-height: 13px;
+  color: #222222;
+  white-space: nowrap;
+}
+
+.checkbox-label--disabled {
+  color: #999999;
+}
+
+/* Focus State */
+.checkbox-input:focus + .checkbox-box {
+  outline: 2px solid #639dfa;
+  outline-offset: 2px;
+}
+
+/* Accessibility */
+.checkbox-input:focus:not(:focus-visible) + .checkbox-box {
+  outline: none;
+}
+

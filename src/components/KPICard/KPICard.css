@@ -1,0 +1,38 @@
+.kpi-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 200px;
+}
+
+.kpi-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+  text-align: center;
+}
+
+.kpi-card-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kpi-card-placeholder {
+  font-size: 14px;
+  color: #9ca3af;
+  text-align: center;
+}
+
+.kpi-card-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0055ff;
+  text-align: center;
+}
+

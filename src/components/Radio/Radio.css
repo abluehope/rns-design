@@ -1,0 +1,127 @@
+/* Radio Container */
+.radio-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+  padding: 0;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.radio-container--disabled,
+.radio-container--disabled-select {
+  cursor: not-allowed;
+}
+
+/* Required State (노란색 배경) */
+.radio-container--required {
+  background-color: #fffabf;
+  padding: 5px;
+}
+
+/* Error State (빨간색 테두리) */
+.radio-container--error {
+  border: 1px solid #f37777;
+  padding: 5px;
+}
+
+/* Radio Input (Hidden) */
+.radio-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Radio Circle */
+.radio-circle {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+/* Unselect State */
+.radio-circle--unselect {
+  background-color: #ffffff;
+  border: 1px solid #cccfd5;
+}
+
+.radio-container:hover .radio-circle--unselect {
+  border-color: #639dfa;
+}
+
+/* Select State */
+.radio-circle--select {
+  background-color: #ffffff;
+  border: 1px solid #639dfa;
+}
+
+.radio-container:hover .radio-circle--select {
+  border-color: #4a86e8;
+}
+
+/* Disabled State */
+.radio-circle--disabled {
+  background-color: #eff2f8;
+  border: 1px solid #dfdfdf;
+}
+
+/* Disabled Select State */
+.radio-circle--disabled-select {
+  background-color: #ffffff;
+  border: 1px solid #639dfa;
+  opacity: 0.6;
+}
+
+/* Inner Circle (when selected) */
+.radio-inner-circle {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #639dfa;
+  transition: all 0.2s ease;
+}
+
+.radio-container:hover .radio-circle--select .radio-inner-circle {
+  background-color: #4a86e8;
+}
+
+.radio-circle--disabled-select .radio-inner-circle {
+  opacity: 1;
+}
+
+/* Radio Label */
+.radio-label {
+  font-family: "Malgun Gothic", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: -0.195px;
+  line-height: 13px;
+  color: #222222;
+  white-space: nowrap;
+}
+
+.radio-label--disabled {
+  color: #999999;
+}
+
+/* Focus State */
+.radio-input:focus + .radio-circle {
+  outline: 2px solid #639dfa;
+  outline-offset: 2px;
+}
+
+/* Accessibility */
+.radio-input:focus:not(:focus-visible) + .radio-circle {
+  outline: none;
+}
+

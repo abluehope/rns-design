@@ -1,0 +1,304 @@
+/* Input Wrapper */
+.input-wrapper {
+  display: inline-block;
+  position: relative;
+}
+
+/* Input Container */
+.input-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 27px;
+  border-radius: 4px;
+  border: 1px solid #d9dbe0;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+/* Input Field */
+.input-field {
+  flex: 1;
+  height: 100%;
+  padding: 0 8px;
+  border: none;
+  background: transparent;
+  font-family: 'Malgun Gothic', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: -0.195px;
+  line-height: 13px;
+  color: #222222;
+  outline: none;
+}
+
+.input-field::placeholder {
+  color: rgba(34, 34, 34, 0.4);
+}
+
+/* Input Cursor */
+.input-cursor {
+  position: absolute;
+  left: calc(8px + var(--cursor-position, 0px));
+  width: 2px;
+  height: 15px;
+  background-color: #000000;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* Clear Button */
+.input-clear-btn {
+  position: absolute;
+  right: 4px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clear-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-color: #999999;
+  position: relative;
+}
+
+.clear-icon::before,
+.clear-icon::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 1.5px;
+  background-color: #ffffff;
+}
+
+.clear-icon::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.clear-icon::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* Status Icons */
+.input-status-icon {
+  position: absolute;
+  right: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+}
+
+/* States */
+.input-container--default {
+  border-color: #d9dbe0;
+  background-color: #ffffff;
+}
+
+.input-container--focus-in {
+  border-color: #639dfa;
+  background-color: #ffffff;
+}
+
+.input-container--focus-out {
+  border-color: #d9dbe0;
+  background-color: #ffffff;
+}
+
+.input-container--read-only {
+  border-color: #d9dbe0;
+  background-color: #f5f6f8;
+}
+
+.input-container--read-only .input-field {
+  cursor: default;
+}
+
+.input-container--disabled {
+  border-color: #d9dbe0;
+  background-color: #e5e7eb;
+  cursor: not-allowed;
+}
+
+.input-container--disabled .input-field {
+  color: #999999;
+  cursor: not-allowed;
+}
+
+.input-container--error {
+  border-color: #ff5a5a;
+  background-color: #ffebeb;
+}
+
+.input-container--success {
+  border-color: #639dfa;
+  background-color: #e8f0fe;
+}
+
+.input-container--necessary {
+  border-color: #f3d28c;
+  background-color: #fffabf;
+}
+
+/* Input Messages */
+.input-message {
+  margin-top: 4px;
+  font-size: 12px;
+  font-family: 'Malgun Gothic', sans-serif;
+  letter-spacing: -0.18px;
+}
+
+.input-message--error {
+  color: #ff5a5a;
+}
+
+.input-message--success {
+  color: #639dfa;
+}
+
+/* DatePicker Specific */
+.datepicker-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.datepicker-separator {
+  font-size: 13px;
+  font-family: 'Malgun Gothic', sans-serif;
+  color: #222222;
+  padding: 0 4px;
+}
+
+.datepicker-input-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.datepicker-button {
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 23px;
+  height: 23px;
+  padding: 0;
+  border: none;
+  background-color: #639dfa;
+  border-radius: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.datepicker-button:hover:not(:disabled) {
+  background-color: #4a86e8;
+}
+
+.datepicker-button:disabled {
+  background-color: #d5d5d5;
+  cursor: not-allowed;
+}
+
+.datepicker-button svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* Search Input */
+.search-container {
+  position: relative;
+}
+
+.search-button {
+  position: absolute;
+  right: 2px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 23px;
+  height: 23px;
+  padding: 0;
+  border: none;
+  background-color: #639dfa;
+  border-radius: 3px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.search-button:hover:not(:disabled) {
+  background-color: #4a86e8;
+}
+
+.search-button:disabled {
+  background-color: #d5d5d5;
+  cursor: not-allowed;
+}
+
+.search-button svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* Spinner (Select) */
+.spinner-container {
+  position: relative;
+}
+
+.spinner-arrow {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-left: 3.5px solid transparent;
+  border-right: 3.5px solid transparent;
+  border-top: 6.5px solid #222222;
+  pointer-events: none;
+}
+
+.spinner-container--disabled .spinner-arrow {
+  border-top-color: #999999;
+}
+
+.spinner-field {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  padding-right: 24px;
+  cursor: pointer;
+}
+
+.spinner-field:disabled {
+  cursor: not-allowed;
+}
+
+/* Focus styles */
+.input-container:focus-within {
+  outline: none;
+}
+
+.input-field:focus {
+  outline: none;
+}
+

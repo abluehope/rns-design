@@ -1,0 +1,149 @@
+/* MDI Tab Container */
+.mdi-tab-container {
+  width: 100%;
+  height: 37px;
+  background-color: #053378;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  gap: 10px;
+}
+
+/* Tab List */
+.mdi-tab-list {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+  overflow-x: auto;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+.mdi-tab-list::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+/* Tab Item */
+.mdi-tab-item {
+  height: 33px;
+  min-width: 150px;
+  background-color: rgba(239, 242, 248, 0.7);
+  border-radius: 6px 6px 0 0;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.mdi-tab-item:hover {
+  background-color: rgba(239, 242, 248, 0.85);
+}
+
+.mdi-tab-item--active {
+  background-color: #eff2f8;
+}
+
+/* Tab Icon */
+.mdi-tab-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Tab Label */
+.mdi-tab-label {
+  font-family: "Noto Sans", "Pretendard Variable", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #3f4651;
+  letter-spacing: -0.21px;
+  line-height: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+
+/* Tab Close Button */
+.mdi-tab-close-btn {
+  width: 16px;
+  height: 16px;
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: color 0.2s ease;
+}
+
+.mdi-tab-close-btn:hover {
+  color: #333;
+}
+
+/* Controls */
+.mdi-tab-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.mdi-control-btn {
+  width: 26px;
+  height: 26px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s ease;
+}
+
+.mdi-control-btn:hover {
+  opacity: 0.8;
+}
+
+.mdi-control-btn--close {
+  width: 26px;
+  height: 26px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.mdi-control-btn--close:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mdi-tab-container {
+    padding: 0 10px;
+  }
+
+  .mdi-tab-item {
+    min-width: 120px;
+    padding: 0 12px;
+  }
+
+  .mdi-tab-label {
+    font-size: 12px;
+  }
+}
+

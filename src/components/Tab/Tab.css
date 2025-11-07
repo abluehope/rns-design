@@ -1,0 +1,41 @@
+/* Tab Container */
+.tab-container {
+  display: inline-flex;
+  gap: 0;
+}
+
+/* Tab Item */
+.tab-item {
+  width: 60px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Noto Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: -0.165px;
+  line-height: 11px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+/* Inactive Tab */
+.tab-item:not(.tab-item--active) {
+  background-color: #e8f0fe;
+  color: #639dfa;
+  border: 1px solid #639dfa;
+}
+
+.tab-item:not(.tab-item--active):hover {
+  background-color: #d0e1fd;
+}
+
+/* Active Tab */
+.tab-item--active {
+  background-color: #639dfa;
+  color: #ffffff;
+  border: 1px solid #639dfa;
+}
+
