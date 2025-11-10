@@ -1,0 +1,117 @@
+/* Investigation Page Layout */
+.investigation-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f5f6f8;
+}
+
+/* Investigation Content */
+.investigation-content {
+  padding: 0 30px 30px 30px;
+}
+
+/* Tab Area */
+.investigation-tab-area {
+  margin-bottom: 10px;
+}
+
+/* Statistics Area */
+.investigation-statistics {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px 20px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.investigation-statistics-left,
+.investigation-statistics-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.investigation-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.investigation-stat-item--primary .investigation-stat-badge {
+  background-color: #639dfa;
+  color: #ffffff;
+}
+
+.investigation-stat-badge {
+  padding: 2px 8px;
+  border-radius: 4px;
+  background-color: #f5f6f8;
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 11px;
+  color: #222222;
+  font-weight: 500;
+}
+
+.investigation-stat-count {
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 11px;
+  color: #222222;
+  font-weight: 600;
+}
+
+.investigation-stat-separator {
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 11px;
+  color: #999999;
+  margin: 0 2px;
+}
+
+/* Table Area */
+.investigation-table-area {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.investigation-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 360px;
+  color: #666666;
+  font-family: "Pretendard Variable", sans-serif;
+  padding: 20px;
+}
+
+.investigation-placeholder p {
+  margin: 4px 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .investigation-content {
+    padding: 0 20px 20px 20px;
+  }
+
+  .investigation-statistics {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .investigation-content {
+    padding: 0 16px 16px 16px;
+  }
+
+  .investigation-statistics-left {
+    flex-wrap: wrap;
+  }
+}

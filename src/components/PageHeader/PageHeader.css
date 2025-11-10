@@ -1,0 +1,206 @@
+/* 페이지 헤더 */
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-header-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.page-header-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.page-header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+/* 페이지 제목 영역 */
+.page-title-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.page-title {
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222222;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* 안내 버튼 */
+.guide-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid #639dfa;
+  background-color: #ffffff;
+  color: #639dfa;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.guide-btn:hover {
+  background-color: #639dfa;
+  color: #ffffff;
+}
+
+.guide-btn--small {
+  width: 14px;
+  height: 14px;
+  font-size: 10px;
+}
+
+/* 브레드크럼 */
+.breadcrumb {
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 11px;
+  color: #666666;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 1.5;
+}
+
+.breadcrumb-separator {
+  color: #999999;
+}
+
+.breadcrumb-active {
+  color: #222222;
+  font-weight: 500;
+}
+
+/* 액션 버튼 영역 */
+.page-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* 액션 버튼 */
+.page-header-action-btn {
+  height: 32px;
+  padding: 0 16px;
+  background-color: #f5f5f5;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #222222;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.page-header-action-btn:hover {
+  background-color: #ebebeb;
+  border-color: #cccccc;
+}
+
+.page-header-action-btn:active {
+  transform: translateY(1px);
+}
+
+/* Primary 버튼 */
+.page-header-action-btn--primary {
+  background-color: #639dfa;
+  border-color: #639dfa;
+  color: #ffffff;
+}
+
+.page-header-action-btn--primary:hover {
+  background-color: #4a8bf5;
+  border-color: #4a8bf5;
+}
+
+/* Secondary 버튼 */
+.page-header-action-btn--secondary {
+  background-color: #ffffff;
+  border-color: #639dfa;
+  color: #639dfa;
+}
+
+.page-header-action-btn--secondary:hover {
+  background-color: #f0f7ff;
+  border-color: #4a8bf5;
+  color: #4a8bf5;
+}
+
+/* Tertiary 버튼 */
+.page-header-action-btn--tertiary {
+  background-color: #ffffff;
+  border-color: #dddddd;
+  color: #666666;
+}
+
+.page-header-action-btn--tertiary:hover {
+  background-color: #f5f5f5;
+  border-color: #cccccc;
+  color: #333333;
+}
+
+/* 액션 아이콘 */
+.page-header-action-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+}
+
+/* 반응형 */
+@media (max-width: 1024px) {
+  .page-header-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .page-header-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-header-actions {
+    flex-wrap: wrap;
+  }
+
+  .page-header-action-btn {
+    height: 28px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .page-title {
+    font-size: 14px;
+  }
+
+  .breadcrumb {
+    font-size: 10px;
+  }
+}
+

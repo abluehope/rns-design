@@ -3,9 +3,15 @@ import DashboardPage from "./pages/DashboardPage";
 import CaseListPage from "./pages/CaseListPage";
 import ComponentsDemoPage from "./pages/ComponentsDemoPage";
 import LandingPage from "./pages/LandingPage";
+import InvestigationPage from "./pages/InvestigationPage";
 import "./App.css";
 
-type PageType = "dashboard" | "caseList" | "components" | "landing";
+type PageType =
+  | "dashboard"
+  | "caseList"
+  | "components"
+  | "landing"
+  | "investigation";
 
 function App() {
   const [currentPage, setCurrentPage] = useState<PageType>("landing");
@@ -44,7 +50,15 @@ function App() {
           }`}
           onClick={() => setCurrentPage("landing")}
         >
-          랜딩 페이지(프레임 통째로)
+          랜딩 페이지(와이어 프레임 사용)
+        </button>
+        <button
+          className={`app-menu-btn ${
+            currentPage === "investigation" ? "app-menu-btn--active" : ""
+          }`}
+          onClick={() => setCurrentPage("investigation")}
+        >
+          해경 페이지
         </button>
       </div>
 
@@ -54,6 +68,7 @@ function App() {
       {currentPage === "dashboard" && <DashboardPage />}
       {currentPage === "caseList" && <CaseListPage />}
       {currentPage === "components" && <ComponentsDemoPage />}
+      {currentPage === "investigation" && <InvestigationPage />}
     </div>
   );
 }

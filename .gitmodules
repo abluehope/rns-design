@@ -1,0 +1,3 @@
+[submodule "rns-design"]
+	path = rns-design
+	url = https://github.com/abluehope/rns-design.git

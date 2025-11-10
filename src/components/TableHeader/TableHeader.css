@@ -1,0 +1,131 @@
+/* Table Header Container */
+.table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  gap: 20px;
+}
+
+/* Left Section: Title + Guide */
+.table-header-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.table-header-title {
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #222222;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Guide Button */
+.table-header-guide {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1px solid #639dfa;
+  background-color: #ffffff;
+  color: #639dfa;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+  font-family: "Pretendard Variable", sans-serif;
+  padding: 0;
+}
+
+.table-header-guide:hover {
+  background-color: #639dfa;
+  color: #ffffff;
+}
+
+/* Right Section: Actions */
+.table-header-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  justify-content: flex-end;
+  min-width: 0;
+}
+
+/* Action Buttons */
+.table-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.table-header-action-btn {
+  height: 29px;
+  padding: 0 12px;
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #666666;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.table-header-action-btn:hover {
+  background-color: #f5f5f5;
+  border-color: #cccccc;
+  color: #333333;
+}
+
+.table-header-action-btn:active {
+  transform: translateY(1px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .table-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .table-header-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .table-header {
+    padding: 10px 12px;
+  }
+
+  .table-header-title {
+    font-size: 13px;
+  }
+
+  .table-header-actions {
+    width: 100%;
+  }
+
+  .table-header-action-btn {
+    font-size: 11px;
+    height: 26px;
+    padding: 0 10px;
+  }
+}

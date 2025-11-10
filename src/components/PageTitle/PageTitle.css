@@ -1,0 +1,199 @@
+/* Page Title Container */
+.page-title-container {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Breadcrumb */
+.page-title-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.page-title-breadcrumb-item {
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #666666;
+  line-height: 14px;
+}
+
+.page-title-breadcrumb-item:last-child {
+  color: #222222;
+  font-weight: 500;
+}
+
+.page-title-breadcrumb-separator {
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 14px;
+  color: #cccccc;
+  line-height: 14px;
+}
+
+/* Main Area */
+.page-title-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Title Section */
+.page-title-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.page-title-heading {
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #222222;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.page-title-subtitle {
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #666666;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Actions */
+.page-title-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.page-title-extra {
+  margin-right: 8px;
+}
+
+/* Action Buttons */
+.page-title-action-btn {
+  height: 40px;
+  padding: 0 24px;
+  background-color: #f5f5f5;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  font-family: "Pretendard Variable", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #222222;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.page-title-action-btn:hover {
+  background-color: #ebebeb;
+  border-color: #cccccc;
+}
+
+.page-title-action-btn:active {
+  transform: translateY(1px);
+}
+
+/* Primary Button */
+.page-title-action-btn--primary {
+  background-color: #639dfa;
+  border-color: #639dfa;
+  color: #ffffff;
+}
+
+.page-title-action-btn--primary:hover {
+  background-color: #4a8bf5;
+  border-color: #4a8bf5;
+}
+
+/* Secondary Button */
+.page-title-action-btn--secondary {
+  background-color: #ffffff;
+  border-color: #639dfa;
+  color: #639dfa;
+}
+
+.page-title-action-btn--secondary:hover {
+  background-color: #f0f7ff;
+  border-color: #4a8bf5;
+  color: #4a8bf5;
+}
+
+/* Tertiary Button */
+.page-title-action-btn--tertiary {
+  background-color: #ffffff;
+  border-color: #dddddd;
+  color: #666666;
+}
+
+.page-title-action-btn--tertiary:hover {
+  background-color: #f5f5f5;
+  border-color: #cccccc;
+  color: #333333;
+}
+
+/* Action Icon */
+.page-title-action-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .page-title-container {
+    padding: 24px 30px;
+  }
+
+  .page-title-main {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .page-title-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-title-container {
+    padding: 20px;
+  }
+
+  .page-title-heading {
+    font-size: 24px;
+  }
+
+  .page-title-subtitle {
+    font-size: 14px;
+  }
+
+  .page-title-actions {
+    flex-wrap: wrap;
+  }
+
+  .page-title-action-btn {
+    height: 36px;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+}
+
