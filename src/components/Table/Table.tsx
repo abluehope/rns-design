@@ -94,7 +94,7 @@ export const Table: React.FC<TableProps> = ({
 
     const newDirection =
       sortColumn === column.key && sortDirection === "asc" ? "desc" : "asc";
-    
+
     setSortColumn(column.key);
     setSortDirection(newDirection);
 
@@ -104,7 +104,8 @@ export const Table: React.FC<TableProps> = ({
   };
 
   const allSelected = selectedRows.length === data.length && data.length > 0;
-  const someSelected = selectedRows.length > 0 && selectedRows.length < data.length;
+  const someSelected =
+    selectedRows.length > 0 && selectedRows.length < data.length;
 
   const tableClasses = [
     "table-container",
@@ -117,7 +118,7 @@ export const Table: React.FC<TableProps> = ({
   return (
     <div className={tableClasses} style={{ height }}>
       <table className="table">
-        <thead className="table-header">
+        <thead>
           <tr>
             {checkable && (
               <th className="table-th table-th--checkbox">
@@ -226,4 +227,3 @@ export const Table: React.FC<TableProps> = ({
 };
 
 export default Table;
-

@@ -9,6 +9,7 @@ import {
   SearchField,
 } from "../components/SearchFilterPanel";
 import { TableHeader } from "../components/TableHeader";
+import { Table } from "../components/Table";
 import { Radio } from "../components/Radio";
 import { Dropdown } from "../components/Dropdown";
 import { TextField, DatePicker } from "../components/Input";
@@ -45,6 +46,173 @@ const InvestigationPage: React.FC = () => {
   const [check1, setCheck1] = useState(false);
   const [check2, setCheck2] = useState(false);
   const [check3, setCheck3] = useState(false);
+
+  // 테이블 상태
+  const [selectedRows, setSelectedRows] = useState<number[]>([]);
+
+  // 테이블 데이터
+  const tableData = [
+    {
+      id: 1,
+      alarm: "",
+      blank: "3",
+      progress: "3",
+      category: "구분",
+      merge: "병합",
+      receiptNo: "2023-00679(09-15)",
+      caseNo: "2023-000275(09-15)",
+      hint: "현행범",
+      suspect: "김결정 외 1명",
+      crime: "사기",
+      victim: "모춘식 외 ...",
+      status: "입건",
+      ship: "모바일",
+    },
+    {
+      id: 2,
+      alarm: "",
+      blank: "45",
+      progress: "45",
+      category: "",
+      merge: "",
+      receiptNo: "2023-00649(09-14)",
+      caseNo: "",
+      hint: "현행범",
+      suspect: "김피혐 외 1명",
+      crime: "폭행",
+      victim: "김피해 외 1명",
+      status: "배당",
+      ship: "내용입니다",
+    },
+    {
+      id: 3,
+      alarm: "",
+      blank: "5",
+      progress: "5",
+      category: "",
+      merge: "",
+      receiptNo: "2023-00645(09-14)",
+      caseNo: "",
+      hint: "현행범",
+      suspect: "선원폭행",
+      crime: "특정범죄가중처벌...",
+      victim: "김피해 외 1명",
+      status: "배당",
+      ship: "",
+    },
+    {
+      id: 4,
+      alarm: "",
+      blank: "5",
+      progress: "5",
+      category: "",
+      merge: "",
+      receiptNo: "2023-00644(09-13)",
+      caseNo: "",
+      hint: "현행범",
+      suspect: "김절도 외 1명",
+      crime: "사기",
+      victim: "김피해 외 1명",
+      status: "배당",
+      ship: "",
+    },
+    {
+      id: 5,
+      alarm: "",
+      blank: "5",
+      progress: "5",
+      category: "",
+      merge: "",
+      receiptNo: "2023-00643(09-13)",
+      caseNo: "",
+      hint: "현행범",
+      suspect: "홍길순",
+      crime: "절도",
+      victim: "",
+      status: "배당",
+      ship: "",
+    },
+    {
+      id: 6,
+      alarm: "",
+      blank: "5",
+      progress: "5",
+      category: "",
+      merge: "",
+      receiptNo: "2023-00642(09-13)",
+      caseNo: "",
+      hint: "현행범",
+      suspect: "김피혐 외 1명",
+      crime: "폐기물관리법위반",
+      victim: "",
+      status: "입건요청",
+      ship: "",
+    },
+    {
+      id: 7,
+      alarm: "",
+      blank: "5",
+      progress: "5",
+      category: "",
+      merge: "",
+      receiptNo: "2023-00641(09-13)",
+      caseNo: "",
+      hint: "현행범",
+      suspect: "김피혐 외 1명",
+      crime: "강도",
+      victim: "",
+      status: "입건요청",
+      ship: "",
+    },
+    {
+      id: 8,
+      alarm: "",
+      blank: "5",
+      progress: "5",
+      category: "",
+      merge: "",
+      receiptNo: "2023-00640(09-13)",
+      caseNo: "",
+      hint: "현행범",
+      suspect: "김절도 외 3명",
+      crime: "변사체검시방해",
+      victim: "",
+      status: "배당",
+      ship: "",
+    },
+    {
+      id: 9,
+      alarm: "",
+      blank: "5",
+      progress: "5",
+      category: "",
+      merge: "",
+      receiptNo: "2023-00639(09-13)",
+      caseNo: "",
+      hint: "현행범",
+      suspect: "",
+      crime: "폭행",
+      victim: "",
+      status: "배당",
+      ship: "",
+    },
+    {
+      id: 10,
+      alarm: "",
+      blank: "6",
+      progress: "6",
+      category: "",
+      merge: "",
+      receiptNo: "2023-00638(09-13)",
+      caseNo: "",
+      hint: "현행범",
+      suspect: "",
+      crime: "폭행",
+      victim: "",
+      status: "입건",
+      ship: "",
+    },
+  ];
 
   const menuItems = [
     { key: "investigation", label: "사건수사" },
@@ -355,38 +523,6 @@ const InvestigationPage: React.FC = () => {
           </SearchRow>
         </SearchFilterPanel>
 
-        {/* 통계 정보 */}
-        <div className="investigation-statistics">
-          <div className="investigation-statistics-left">
-            <span className="investigation-stat-item investigation-stat-item--primary">
-              <span className="investigation-stat-badge">진행중</span>
-              <span className="investigation-stat-count">601건</span>
-            </span>
-            <span className="investigation-stat-separator">(</span>
-            <span className="investigation-stat-item">
-              <span className="investigation-stat-badge">입건</span>
-              <span className="investigation-stat-count">309건</span>
-            </span>
-            <span className="investigation-stat-item">
-              <span className="investigation-stat-badge">미입건</span>
-              <span className="investigation-stat-count">292건</span>
-            </span>
-            <span className="investigation-stat-separator">)</span>
-            <span className="investigation-stat-item">
-              <span className="investigation-stat-badge">3개월 이하</span>
-              <span className="investigation-stat-count">267건</span>
-            </span>
-            <span className="investigation-stat-item">
-              <span className="investigation-stat-badge">6개월 이하</span>
-              <span className="investigation-stat-count">134건</span>
-            </span>
-            <span className="investigation-stat-item">
-              <span className="investigation-stat-badge">6개월 이상</span>
-              <span className="investigation-stat-count">200건</span>
-            </span>
-          </div>
-        </div>
-
         {/* 테이블 영역 */}
         <div className="investigation-table-area">
           <TableHeader
@@ -426,11 +562,127 @@ const InvestigationPage: React.FC = () => {
               },
             ]}
           />
-          <div className="investigation-placeholder">
-            <p>테이블 컴포넌트 영역</p>
-            <p style={{ fontSize: "12px", color: "#999" }}>
-              Table 컴포넌트를 사용하여 사건 목록을 표시할 수 있습니다.
-            </p>
+
+          {/* 테이블 */}
+          <Table
+            columns={[
+              {
+                key: "alarm",
+                header: "알림",
+                width: 60,
+                align: "center",
+              },
+              {
+                key: "blank",
+                header: "",
+                width: 40,
+                align: "center",
+              },
+              {
+                key: "progress",
+                header: "경과",
+                width: 40,
+                align: "center",
+              },
+              {
+                key: "category",
+                header: "구분",
+                width: 83,
+                align: "center",
+              },
+              {
+                key: "merge",
+                header: "병합",
+                width: 40,
+                align: "center",
+              },
+              {
+                key: "receiptNo",
+                header: "접수번호",
+                width: 128,
+                align: "left",
+              },
+              {
+                key: "caseNo",
+                header: "사건번호",
+                width: 124,
+                align: "left",
+              },
+              {
+                key: "hint",
+                header: "접수단서",
+                width: 80,
+                align: "center",
+              },
+              {
+                key: "suspect",
+                header: "피(혐)의자",
+                width: 100,
+                align: "left",
+              },
+              {
+                key: "crime",
+                header: "죄명",
+                width: 136,
+                align: "left",
+              },
+              {
+                key: "victim",
+                header: "피해자",
+                width: 100,
+                align: "left",
+              },
+              {
+                key: "status",
+                header: "진행상태",
+                width: 97,
+                align: "center",
+              },
+              {
+                key: "ship",
+                header: "피의선박",
+                width: 97,
+                align: "left",
+              },
+            ]}
+            data={tableData}
+            checkable
+            selectedRows={selectedRows}
+            onSelectionChange={setSelectedRows}
+            onRowClick={(row) => console.log("행 클릭:", row)}
+            height={362}
+          />
+        </div>
+
+        {/* 통계 정보 */}
+        <div className="investigation-statistics">
+          <div className="investigation-statistics-left">
+            <span className="investigation-stat-item investigation-stat-item--primary">
+              <span className="investigation-stat-badge">진행중</span>
+              <span className="investigation-stat-count">601건</span>
+            </span>
+            <span className="investigation-stat-separator">(</span>
+            <span className="investigation-stat-item">
+              <span className="investigation-stat-badge">입건</span>
+              <span className="investigation-stat-count">309건</span>
+            </span>
+            <span className="investigation-stat-item">
+              <span className="investigation-stat-badge">미입건</span>
+              <span className="investigation-stat-count">292건</span>
+            </span>
+            <span className="investigation-stat-separator">)</span>
+            <span className="investigation-stat-item">
+              <span className="investigation-stat-badge">3개월 이하</span>
+              <span className="investigation-stat-count">267건</span>
+            </span>
+            <span className="investigation-stat-item">
+              <span className="investigation-stat-badge">6개월 이하</span>
+              <span className="investigation-stat-count">134건</span>
+            </span>
+            <span className="investigation-stat-item">
+              <span className="investigation-stat-badge">6개월 이상</span>
+              <span className="investigation-stat-count">200건</span>
+            </span>
           </div>
         </div>
       </div>
